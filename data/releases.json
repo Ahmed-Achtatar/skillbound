@@ -1,0 +1,881 @@
+[
+ {
+  "tag_name": "v1.0.43",
+  "published_at": "2026-12-18T03:15:17Z",
+  "body": "## Highlights\n- SkillBound is now on PC (Windows). Download it from the website, unzip it and run SkillBound.exe. It updates itself like the phone app.\n\n## New\n- PC players and phone players share the same updates, so everyone stays on the same version.\n\n## Improvements\n- The website's download button gives Windows PCs the PC version, with a link to the Android version just below.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 935,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.43/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 1036092,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.43/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.42",
+  "published_at": "2026-12-18T02:13:44Z",
+  "body": "## Highlights\n- Nil's Steal Skill is much easier to use on phones.\n\n## Improvements\n- Nil's stolen skill choices now sit in an arc just above his skills instead of at the screen edge, so every phone can reach them.\n- Choices stay in place when an enemy reuses a skill, so the icon under your finger never changes, and the one in Skill 3 is ringed.\n- Hold a choice to read what that skill does before you take it; a quick tap takes it.\n\n## Fixes\n- Taps on Nil's Steal Skill choices now always register on phones.\n- Draft picks now go from the top player to the bottom on each team, alternating sides, instead of always starting from the middle.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 773,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.42/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 987660,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.42/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.41",
+  "published_at": "2026-12-18T00:49:52Z",
+  "body": "## Highlights\n- Towers and the base now defend like in other mobile MOBAs, and you can see their range before you walk in.\n- Smoother play on phones that can't keep up with 60 fps.\n\n## New\n- Enemy towers and bases show a soft range circle as you get close; it turns red when they're aiming at you.\n- The base now shoots at enemies who attack it.\n- Google sign-in opens inside the app on supported phones (falls back to the browser otherwise).\n\n## Improvements\n- Heroes talk less: voice lines play now and then instead of on every action.\n- Phones that can't hold 60 fps switch to a steady 30 fps instead of stuttering.\n- Phones on High quality are capped at 60 fps to stay cool and smooth.\n- Lighter on the phone's processor during fights.\n\n## Fixes\n- Towers now turn on a hero who attacks an ally under them.\n- Bots no longer stand idle at the base or in one spot for long stretches.\n- Bots no longer keep walking home when they have nothing to buy.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 631,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.41/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 141422056,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.41/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.40",
+  "published_at": "2026-12-18T00:30:20Z",
+  "body": "## Highlights\n- Towers and the base now defend like in other mobile MOBAs, and you can see their range before you walk in.\n- Smoother play on phones that can't keep up with 60 fps.\n\n## New\n- Enemy towers and bases show a soft range circle as you get close; it turns red when they're aiming at you.\n- The base now shoots at enemies who attack it.\n- Google sign-in opens inside the app on supported phones (falls back to the browser otherwise).\n\n## Improvements\n- Heroes talk less: voice lines play now and then instead of on every action.\n- Phones that can't hold 60 fps switch to a steady 30 fps instead of stuttering.\n- Phones on High quality are capped at 60 fps to stay cool and smooth.\n- Lighter on the phone's processor during fights.\n\n## Fixes\n- Towers now turn on a hero who attacks an ally under them.\n- Bots no longer stand idle at the base or in one spot for long stretches.\n- Bots no longer keep walking home when they have nothing to buy.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 629,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.40/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 141422020,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.40/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.37",
+  "published_at": "2026-12-17T12:43:38Z",
+  "body": "## Highlights\n- Play Classic with a friend: search together as a duo, and if no players turn up within 30 seconds you face hard bots.\n\n## New\n- Classic now finds real players online, solo or as a duo. Guests can play too. Classic never changes your rank.\n\n## Improvements\n- Bots now play Rivet, Mycel and Ashlar properly: they plant robots, climb in beside them, time Mycel's frenzy and bloom, and use Ashlar's squares well.\n\n## Fixes\n- Fixed the online draft freezing: picks and bans now go through, and you join the match without restarting the game.\n- Rivet's robots now appear in online matches.\n- Kald's ultimate no longer repeats or stays frozen on the map online.\n- Tower shots no longer hang in the air where they were fired.\n- Fixed a Fulgur glitch when his form ended.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 796,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.37/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 9679180,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.37/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.36",
+  "published_at": "2026-12-16T21:48:53Z",
+  "body": "## Highlights\n- Four heroes have brand-new skill sets: Rivet, Mycel, Folio and Ashlar.\n\n## New\n- Rivet: fires exploding rockets, plants up to 2 Turret Bots, climbs inside a bot to move with it, and builds a big robot that hunts enemy heroes.\n- Mycel: a chargeable spore bomb, hidden sprouts that jump on passing heroes, faster slowing attacks, and a burst that either heals allies or poisons enemies.\n- Folio: open his book to gather knowledge, then spend it for speed, revealing enemies, or stopping time across the map. Also new: an ink circle that stuns and blue ink that locks a skill.\n- Ashlar: place and steer violet squares that burn or push enemies, send them hunting on their own, or pull them onto yourself.\n\n## Improvements\n- Kald's ice skills have new frozen-ground and ice effects.\n- Bushes are now swaying grass, and soft cloud shadows drift over the map.\n- Softer, more natural lighting across the battlefield.\n- Polished loading screen.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 773,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.36/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 9600460,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.36/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.35",
+  "published_at": "2026-12-13T23:38:28Z",
+  "body": "## Highlights\n- Ranked now grows with you: new players start with no bans and against bots, and bans unlock as you climb.\n\n## New\n- Ranked bans by rank: no bans in Ripple and Current, 1 ban in Undertow, 2 in Tempest and Maelstrom, 3 in Stormcrown and Tidebound.\n- New ranked players (Ripple and Current) team up against bots until they reach Undertow.\n- Your progress (starter hero, heroes, coins, tutorial) is now saved to your account, so signing in on another phone or after reinstalling brings it back.\n\n## Improvements\n- Bots take their time to pick and ban in the draft, so you can follow what happens.\n- A ban can never take away the only hero you own.\n- The ping next to the minimap now shows your real connection ping.\n\n## Fixes\n- Fixed the \"Getting your match ready\" window popping up again and again after a ranked match ended badly.\n- Classic and Ranked matches no longer offer a way back to the main menu mid-match: win, lose or surrender.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 858,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.35/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 708716,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.35/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.34",
+  "published_at": "2026-12-13T18:06:28Z",
+  "body": "## Highlights\n- The game is now about a third smaller to download and install, with the same graphics and sound.\n\n## Improvements\n- Old art that the game no longer used has been removed from the app.\n- Images are packed more tightly, with no change in how anything looks.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 557,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.34/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 140838908,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.34/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.33",
+  "published_at": "2026-12-11T23:57:05Z",
+  "body": "## Highlights\n- A clearer match screen and a new-look Collection.\n\n## New\n- The Collection now looks like the Store: a large hero showcase, illustrated tiles, and Equip buttons right beside each skin and cosmetic.\n- While aiming a long-range skill, the camera leans toward your aim and pulls back slightly so you can see where it lands.\n\n## Improvements\n- Training uses the same camera distance as a real match.\n- Your ping now shows next to the minimap.\n- The match stats window is bigger, sharper and easier to read: one row per hero with K/D/A, gold and items.\n- The shop button is now a yellow market tab with your gold beside it.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 806,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.33/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 16591260,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.33/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.32",
+  "published_at": "2026-12-11T21:42:56Z",
+  "body": "## Highlights\n- Fulgur is remade: new skills, a drawn ultimate, and brand-new lightning effects.\n\n## New\n- Fulgur's Lightning Bolt can be held to charge for more damage, and every hit from Fulgur leaves an electric mark on the enemy.\n- Spark Step: teleport behind a marked enemy and turn into lightning, untouchable for a moment.\n- Overdrive: faster basic attacks for 3 seconds, with lightning surging up Fulgur's body and crackling along his blade.\n- Storm Cut (ultimate): pick an enemy hero, then draw up to 4 lines inside the storm zone around them. Fulgur turns white and slashes along each line. Enemies can dodge the lines unless they are slowed or stunned.\n- Fulgur's basic attacks now lunge toward the enemy, so he can catch fleeing targets.\n\n## Improvements\n- All of Fulgur's effects glow, flicker and crackle, and his big hits ripple the air around them.\n- Longer, clearer hit lines on Fulgur's attacks.\n- Downloading an update now shows a clear progress bar with the percentage, size, speed and time left.\n- The loading screen after the draft is cleaner: hero cards are no longer covered, with simple progress bars.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 791,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.32/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 16549308,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.32/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.31",
+  "published_at": "2026-12-11T15:15:56Z",
+  "body": "## Highlights\n- Aeliana's fire comes alive: real flames on her blade, burning trails behind her swings and bigger, cleaner skill effects.\n\n## New\n- Aeliana's skills have new fire effects, and the ground burns where her flames land.\n- Kindra's basic attacks have a new, punchier look.\n- Heroes get softer lighting and richer colour, so they stand out better on the map.\n\n## Improvements\n- Clearer target ring under the enemy you are attacking.\n- Watchstones show more clearly which team holds them.\n- Polish to the death screen and the end-of-match screen.\n- Bosses look and feel more solid in fights.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 804,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.31/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 12560956,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.31/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.30",
+  "published_at": "2026-12-10T01:11:20Z",
+  "body": "## Highlights\n- A cleaner, see-through battle screen, a closer camera and smoother fights.\n\n## New\n- Items you can afford now light up with a yellow outline, in the shop and on the quick-buy button. One tap on quick-buy buys it.\n- New skill icons for every hero, painted in the same style as the items.\n- The edges of the battle view now fade softly into the map's own colours. You can turn this off in Settings, Display, Edge tint.\n- More bushes beside the lanes, the river and the jungle entrances, so ambushes are possible everywhere.\n- The draft announcer now calls your turn to pick, ally and enemy picks and the ban phase, in English and Arabic.\n\n## Improvements\n- Smoother fights, with fewer short freezes when many units clash.\n- The first recall of a match no longer stutters.\n- The battle screen is simpler: plain glass panels and round buttons instead of heavy frames. Tapping your gold opens the shop.\n- The camera sits a little closer to the action.\n- The loading screen now stays until the match is ready, so there is no black screen before the fight.\n- The screen flips when you turn your phone over, and always stays wide.\n- Voices and sound effects start at half volume for new players.\n\n## Fixes\n- Choosing a starter hero now unlocks only that hero; the others are bought in the store.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 849,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.30/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 6125612,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.30/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.29",
+  "published_at": "2026-12-09T16:56:27Z",
+  "body": "## Highlights\n- Fixed the update getting stuck on the download screen.\n\n## Fixes\n- Updates now finish on slower connections instead of restarting over and over.\n- Online play connects to our new game server.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 582,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.29/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 204811178,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.29/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.28",
+  "published_at": "2026-12-09T13:52:10Z",
+  "body": "## Highlights\n- Online play is back: private rooms and ranked now connect to our new game server.\n\n## Improvements\n- Polish across the draft screen, the in-match HUD and hero effects.\n\n## Fixes\n- Fixed online rooms and ranked failing to connect after the server move.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 726,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.28/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 49744444,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.28/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.27",
+  "published_at": "2026-11-23T22:38:54Z",
+  "body": "## Highlights\n- Smoother fights: no more stutter the first time a skill or attack is used, and hero voices are no longer too loud.\n\n## New\n- Death recap: see who killed you and what hit you hardest, and look around at your living teammates while you wait.\n- Kill feed: recent hero kills show at the top of the screen.\n- Quick chat: send your team short messages from the CHAT button.\n- Duo ranked queue and a friends leaderboard.\n- Titan's Girdle and Windspire now have an active: a shield and a burst of speed.\n- New skill effects for Subject 99.\n\n## Improvements\n- Hero voices start at a lower volume (you can still turn them up in Settings > Audio).\n- Towers take much less damage from heroes when no enemy minions are near them.\n- A team that falls far behind in gold earns more from kills and assists.\n- Online: a player who goes idle is covered by a bot until they come back, and their team is told.\n- Crossfire: the shop opens only while you are dead.\n\n## Fixes\n- Fixed small hitches when using skills and basic attacks.\n- Fixed a camera glitch that could break the view during replays.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 785,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.27/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 21762300,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.27/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.26",
+  "published_at": "2026-11-09T18:12:11Z",
+  "body": "## Highlights\n- Fights hit harder: new basic attack effects, weapon swings with real follow-through, and punchier hit feel.\n\n## New\n- New basic attack effects for Kindra, Moth, Kald and Fulgur.\n- Weapon swings leave a motion trail and chain into combos more smoothly.\n- Screen shake setting, so you can turn camera shake down or off.\n- Draft: pick your lane, see who is ready, and swap picks with a tap.\n- Profile: match history with net worth, MVP, hero damage and your item build.\n- Events: daily tasks, achievements and a level road with rewards.\n\n## Improvements\n- Heroes now hide properly behind walls and inside bushes; bushes sway more naturally.\n- Redesigned loading screen, results screen and hero cards.\n- In-match scoreboard shows K / D / A, gold and damage side by side.\n- Store: tap an item to see it before buying.\n- Friends list and party seats are clearer.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 811,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.26/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 21568156,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.26/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.25",
+  "published_at": "2026-11-06T09:00:42Z",
+  "body": "## Highlights\n- Friends and parties are here: find players, add friends and team up.\n\n## New\n- Search players by name or ID and send friend requests; accept, decline or cancel them.\n- Remove or block a friend.\n- Invite online friends to a party of up to 3; join or decline invites, leave, kick or hand over the lead.\n- Party chat and private messages with friends.\n- When your party leader opens a private room, the party joins it automatically.\n- Player names are now unique: nobody else can take yours.\n\n## Improvements\n- After an update, the game restarts by itself. (This update still asks you to open the game again once.)\n\n## Fixes\n- Linking your account with Google now works on phones: pick your account in the browser, then come back to the game.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 770,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.25/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 9247708,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.25/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.24",
+  "published_at": "2026-11-05T14:07:05Z",
+  "body": "## Highlights\n- Place your own buttons: Settings > Controls > Edit layout lets you drag and resize every match button, and your layout follows your account to any phone.\n\n## New\n- Button layout editor: move and resize the joystick, Attack, skills, Recall, spell, potion and item buttons, with Reset to go back to the default.\n- Your button layout is saved with your account, so it comes back when you sign in on another phone or after reinstalling.\n\n## Improvements\n- Settings are tidier: four tabs, with each option right next to its name.\n- Language, version, patch notes and community links now live in the Account tab.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 789,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.24/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 8503724,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.24/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.23",
+  "published_at": "2026-11-03T19:22:49Z",
+  "body": "## Highlights\n- Guests can now link their account and keep everything.\n\n## New\n- Settings \u00e2\u2020\u2019 Account \u00e2\u2020\u2019 Link account: link an email to your guest account. Your stats, heroes and rank stay with you, and a linked account can play Ranked.\n- Google linking is on its way.\n\n## Improvements\n- An announcer now calls out the match start, kills and multi-kills.\n- Ranked asks guests to link an account before queueing.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 590,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.23/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 158377516,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.23/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.21",
+  "published_at": "2026-10-22T11:38:46Z",
+  "body": "## Highlights\n- A fresh install of the app. It's a bigger download this one time, but future updates will be much smaller and faster.\n\n## How to update\n- Tap Download in the game, open the file and install it over the old app. Your progress is kept.\n\n## Improvements\n- Smaller game size on your phone.\n- Everything from the last updates is included: French and Arabic, the hero draft, the in-match scoreboard, the new map look, and the fixed joystick with bigger phone controls.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 561,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.21/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 169806316,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.21/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.20",
+  "published_at": "2026-10-22T11:25:57Z",
+  "body": "## Highlights\n- Smoother movement: the joystick now stays in place and keeps you walking while your thumb holds still.\n\n## Improvements\n- A small push on the joystick is enough to walk at full speed, in any direction.\n- Bigger joystick, attack and skill buttons on phones.\n- Bigger minimap on phones, and you can drag from its edge too, so looking around the map is easier.\n- Bigger ping button and ping wheel on phones.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 759,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.20/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 75517388,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.20/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.19",
+  "published_at": "2026-10-22T11:08:30Z",
+  "body": "## Highlights\n- The game now speaks French and Arabic. Pick your language in Settings.\n- A new hero draft before each match: ban a hero, then take turns picking.\n\n## New\n- Hero draft screen with role filters and favourite heroes.\n- In-match scoreboard: tap the top bar to see every hero's level, K/D/A, gold and items.\n- \"Join the community\" event: open our Discord and WhatsApp links for a big coin reward.\n- Kald has brand-new ice effects on all of his skills.\n\n## Improvements\n- The map looks better: softer moonlit edges, new lighting and a calmer atmosphere.\n- Bases, towers and gates have new art that fits the map.\n- Kindra's skills hit with more weight and clearer shapes.\n- Bots play smarter: they group up, push towers and pick their fights better.\n- Skill aiming feels cleaner.\n\n## Balance\n- Skill damage raised for Folio, Rivet, Fulgur, Ashlar and Mycel so their abilities matter more next to basic attacks.\n- Moth's basic attacks deal more damage in their trail.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 834,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.19/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 75492076,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.19/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.18",
+  "published_at": "2026-10-18T22:51:47Z",
+  "body": "## Highlights\n- Kindra's big moments got a full visual upgrade: her skills now look as strong as they hit.\n\n## Improvements\n- Flashpoint: a giant flame sword drops behind Kindra when she ignites, her swings leave tall walls of fire, and smoke rises off her when it ends.\n- Flashpoint: her sword burns brighter, and no flames trail at her feet while she runs.\n- Heavy Cut at full heat: the ground splits along the swing and a wall of fire bursts out of the crack, throwing molten rocks.\n- Short Dash: Kindra streaks like a comet and lands in a burst of flame.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 791,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.18/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 23196,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.18/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.17",
+  "published_at": "2026-10-18T22:24:46Z",
+  "body": "## Highlights\n- Storms now sweep across the battlefield: rain rolls in from one side, wets the ground and dries off after it passes.\n- A new glass movement stick that follows your thumb.\n\n## New\n- Events: a new events rail in the lobby, starting with Novice Rewards.\n- Settings \u00e2\u20ac\u00ba Account \u00e2\u20ac\u00ba \"Share usage stats\": anonymous play stats that help us balance heroes and improve matches. Turn it off any time.\n\n## Improvements\n- The movement stick now follows your thumb anywhere in the bottom-left corner.\n- The camera sits closer on phones.\n- Heroes stay visible on top of bushes.\n- You can walk right up to the map's outer walls.\n- Aeliana's skills have bigger, punchier effects.\n\n## Changes\n- Capturing the Relay no longer opens shortcuts through the walls.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 613,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.17/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 126168254,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.17/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.16",
+  "published_at": "2026-10-18T00:45:43Z",
+  "body": "## Highlights\n- Hero select now fits every screen: no more scrolling to reach your build or battle spell.\n\n## Improvements\n- Hero select: every hero is visible at once, on any phone or screen size.\n- Hero select: on smaller screens, Skills, Build and Spell sit in tabs so everything stays on screen.\n- Hero select: the hero now stands on the stage, and the build and spell panels are tidier.\n- Drag anywhere on the empty right side of the screen to look around the map.\n- Items can now be bought anywhere on the map in 3v3, not only at base.\n\n## Changes\n- Music and sound effects are turned off for now while new ones are being made.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 774,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.16/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 10773964,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.16/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.15",
+  "published_at": "2026-10-18T00:05:17Z",
+  "body": "## Highlights\n- Fixes the flickering HUD from the previous update, and everything animates smoothly again.\n\n## Improvements\n- Hero movement, attacks, skill effects, trails and projectiles animate smoothly at your screen's full frame rate.\n- The camera, skill aiming and effects that follow heroes stay glued to them.\n- Further performance improvements in the HUD.\n\n## Fixes\n- Fixed skill numbers, buttons and other HUD elements flickering during matches.\n- Fixed the joystick and attack button lagging behind your thumb.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 739,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.15/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 10680092,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.15/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.14",
+  "published_at": "2026-10-17T23:37:16Z",
+  "body": "## Highlights\n- Matches run much more smoothly, especially on phones.\n\n## New\n- Settings > Graphics > Show performance: shows FPS and frame cost during a match.\n\n## Improvements\n- Large performance improvements in matches, with lower load on the phone.\n- Minions and bots now walk around towers and other obstacles and return to their lane.\n\n## Fixes\n- Fixed minions getting stuck at the first tower and piling up.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 732,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.14/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 10225500,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.14/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.13",
+  "published_at": "2026-10-17T13:48:57Z",
+  "body": "## Highlights\n- The battlefield now has real lighting: the map is darker, and towers, cores, crystals, heroes and skills light up the ground around them.\n\n## New\n- Soft, colored light pools around towers, cores and watchstones, in your team's colors or the crystal's violet.\n- Heroes carry a gentle light, and skills briefly light the ground where they hit.\n- Light catches the stones and cracks of the map, shimmers around crystals and flickers with fire.\n- Heroes standing near a light get a thin rim of its color.\n- Small motes drift inside the brightest lights.\n- The map slowly grows darker as the match goes on.\n- Lanes are a little brighter, the wilds and bushes darker.\n\n## Improvements\n- Hero select: the hero list now scrolls smoothly by dragging or with the mouse wheel, with a slim scrollbar.\n- Hero select: the chosen role is marked with a quiet glass highlight.\n- Hero select: the ability card is redesigned, with the passive on one side and the skills on the other.\n- Hero select: ability text now fits its card on every screen size.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 725,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.13/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 10148156,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.13/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.12",
+  "published_at": "2026-10-17T06:39:57Z",
+  "body": "Interface and performance improvements.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 686,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.12/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 8398860,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.12/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.11",
+  "published_at": "2026-10-16T06:51:56Z",
+  "body": "Fixed bugs in the interface and movement.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 566,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.11/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 1157276,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.11/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.10",
+  "published_at": "2026-10-16T06:06:04Z",
+  "body": "Fixed a stability bug.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 547,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.10/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 1115292,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.10/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.9",
+  "published_at": "2026-10-16T04:33:22Z",
+  "body": "New map and performance improvements.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 402,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.9/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 121850103,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.9/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.7",
+  "published_at": "2026-10-16T03:04:10Z",
+  "body": "New startup screen and update improvements.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 408,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.7/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 140254499,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.7/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.6",
+  "published_at": "2026-10-16T02:34:29Z",
+  "body": "Minor improvements.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 440,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.6/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 10300,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.6/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.5",
+  "published_at": "2026-10-16T02:29:13Z",
+  "body": "Fixed a bug in the update system.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 302,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.5/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 140128593,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.5/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.4",
+  "published_at": "2026-10-16T02:16:50Z",
+  "body": "Interface improvements.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 444,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.4/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 10300,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.4/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.3",
+  "published_at": "2026-10-16T02:11:26Z",
+  "body": "Minor improvements.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 440,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.3/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 428,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.3/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.2",
+  "published_at": "2026-10-16T02:04:25Z",
+  "body": "Update system improvements.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 296,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.2/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 140128593,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.2/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.1",
+  "published_at": "2026-10-16T00:10:44Z",
+  "body": "Minor improvements.",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 440,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.1/manifest.json"
+   },
+   {
+    "name": "patch.pck",
+    "size": 1747548,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.1/patch.pck"
+   }
+  ]
+ },
+ {
+  "tag_name": "v1.0.0",
+  "published_at": "2026-10-15T07:36:40Z",
+  "body": "First friends build",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 288,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.0/manifest.json"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 138879493,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/v1.0.0/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "install",
+  "published_at": "2026-10-15T07:36:42Z",
+  "body": "Download SkillBound.apk on your Android phone and open it to install. The game updates itself after that.",
+  "assets": [
+   {
+    "name": "SkillBound-PC.zip",
+    "size": 150595804,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/install/SkillBound-PC.zip"
+   },
+   {
+    "name": "SkillBound.apk",
+    "size": 141422056,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/install/SkillBound.apk"
+   }
+  ]
+ },
+ {
+  "tag_name": "test",
+  "published_at": "2026-10-18T18:37:38Z",
+  "body": "## Highlights\n- The game is now about a third smaller to download and install, with the same graphics and sound.\n\n## Improvements\n- Old art that the game no longer used has been removed from the app.\n- Images are packed more tightly, with no change in how anything looks.\n",
+  "assets": [
+   {
+    "name": "manifest.json",
+    "size": 557,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/manifest.json"
+   },
+   {
+    "name": "patch_1.0.10.pck",
+    "size": 6659292,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.10.pck"
+   },
+   {
+    "name": "patch_1.0.11.pck",
+    "size": 6895372,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.11.pck"
+   },
+   {
+    "name": "patch_1.0.12.pck",
+    "size": 8998428,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.12.pck"
+   },
+   {
+    "name": "patch_1.0.13.pck",
+    "size": 9400556,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.13.pck"
+   },
+   {
+    "name": "patch_1.0.15.pck",
+    "size": 512172,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.15.pck"
+   },
+   {
+    "name": "patch_1.0.16.pck",
+    "size": 5827484,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.16.pck"
+   },
+   {
+    "name": "patch_1.0.17.pck",
+    "size": 6047564,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.17.pck"
+   },
+   {
+    "name": "patch_1.0.18.pck",
+    "size": 6047868,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.18.pck"
+   },
+   {
+    "name": "patch_1.0.19.pck",
+    "size": 6183132,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.19.pck"
+   },
+   {
+    "name": "patch_1.0.2.pck",
+    "size": 8028,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.2.pck"
+   },
+   {
+    "name": "patch_1.0.20.pck",
+    "size": 6184252,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.20.pck"
+   },
+   {
+    "name": "patch_1.0.21.pck",
+    "size": 6264124,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.21.pck"
+   },
+   {
+    "name": "patch_1.0.22.pck",
+    "size": 6264268,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.22.pck"
+   },
+   {
+    "name": "patch_1.0.23.pck",
+    "size": 6267052,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.23.pck"
+   },
+   {
+    "name": "patch_1.0.24.pck",
+    "size": 6268844,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.24.pck"
+   },
+   {
+    "name": "patch_1.0.25.pck",
+    "size": 6273020,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.25.pck"
+   },
+   {
+    "name": "patch_1.0.26.pck",
+    "size": 6273660,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.26.pck"
+   },
+   {
+    "name": "patch_1.0.27.pck",
+    "size": 6280428,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.27.pck"
+   },
+   {
+    "name": "patch_1.0.28.pck",
+    "size": 6779132,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.28.pck"
+   },
+   {
+    "name": "patch_1.0.29.pck",
+    "size": 19330028,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.29.pck"
+   },
+   {
+    "name": "patch_1.0.3.pck",
+    "size": 5820,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.3.pck"
+   },
+   {
+    "name": "patch_1.0.30.pck",
+    "size": 47312156,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.30.pck"
+   },
+   {
+    "name": "patch_1.0.32.pck",
+    "size": 806028,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.32.pck"
+   },
+   {
+    "name": "patch_1.0.33.pck",
+    "size": 816604,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.33.pck"
+   },
+   {
+    "name": "patch_1.0.34.pck",
+    "size": 6125596,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.34.pck"
+   },
+   {
+    "name": "patch_1.0.35.pck",
+    "size": 12560940,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.35.pck"
+   },
+   {
+    "name": "patch_1.0.36.pck",
+    "size": 16549292,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.36.pck"
+   },
+   {
+    "name": "patch_1.0.37.pck",
+    "size": 16591244,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.37.pck"
+   },
+   {
+    "name": "patch_1.0.4.pck",
+    "size": 2764860,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.4.pck"
+   },
+   {
+    "name": "patch_1.0.5.pck",
+    "size": 13094428,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.5.pck"
+   },
+   {
+    "name": "patch_1.0.7.pck",
+    "size": 1882636,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.7.pck"
+   },
+   {
+    "name": "patch_1.0.8.pck",
+    "size": 1886444,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.8.pck"
+   },
+   {
+    "name": "patch_1.0.9.pck",
+    "size": 1949548,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/patch_1.0.9.pck"
+   },
+   {
+    "name": "SkillBound-Test.apk",
+    "size": 140838908,
+    "browser_download_url": "https://github.com/Ahmed-Achtatar/skillbound-releases/releases/download/test/SkillBound-Test.apk"
+   }
+  ]
+ }
+]
